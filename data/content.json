@@ -7,7 +7,12 @@
   {
     "id": "bio-2",
     "category": "bio",
-    "text": "Shoumik's research focuses on evaluating Large Language Models for clinical decision support in resource-limited healthcare settings. He believes technology, when built thoughtfully, can create meaningful change — especially in healthcare and education. His roles include Software Engineer and Researcher."
+    "text": "Shoumik's research focuses on evaluating Large Language Models for clinical decision support in resource-limited healthcare settings, and he is also studying concept drift in Android malware detection. He believes technology, when built thoughtfully, can create meaningful change, especially in healthcare and education. His roles include Software Engineer and Researcher."
+  },
+  {
+    "id": "status-now",
+    "category": "bio",
+    "text": "Current status: Shoumik is a final-year student who currently teaches coding part-time at Dreamers Academy (since October 2026) and is looking for tech and academia roles, including software engineering, research and teaching positions."
   },
   {
     "id": "contact-1",
@@ -17,12 +22,12 @@
   {
     "id": "skills-1",
     "category": "skills",
-    "text": "Programming languages: Java, Python, JavaScript, PHP. Web technologies: React, HTML, CSS, Firebase, Laravel. Databases: MySQL, Firebase DB."
+    "text": "Programming languages: Python, Java, JavaScript, TypeScript, PHP. Web and backend: React, Next.js, FastAPI, Laravel, HTML, CSS, Tailwind CSS, Firebase, Supabase. Databases: MySQL, PostgreSQL, Firebase DB."
   },
   {
     "id": "skills-2",
     "category": "skills",
-    "text": "Machine learning / AI skills: XGBoost, SHAP, Scikit-learn. AI tools used: Claude, ChatGPT, Gemini, Groq, Perplexity."
+    "text": "Machine learning and AI skills: Scikit-learn, XGBoost, SHAP, Pandas, MediaPipe and OpenCV for computer vision, ONNX Runtime Web for in-browser inference. AI tools used: Claude, ChatGPT, Gemini, Groq, Perplexity."
   },
   {
     "id": "education-1",
@@ -37,17 +42,32 @@
   {
     "id": "research-1",
     "category": "research",
-    "text": "Ongoing research (2026): LLM Evaluation for Clinical Decision Support. Comparing free LLMs — Llama 3.3-70B via Groq and Gemini Flash — against paid alternatives like GPT-4o mini for clinical decision support in resource-limited healthcare settings. Applies XGBoost for disease risk prediction and SHAP for model explainability using the IMPACT scoring framework. Conducted at the Department of Software Engineering, DIU, 2026."
+    "text": "Ongoing research (2026): LLM Evaluation for Clinical Decision Support. Compares free-tier LLMs (Llama 3.3-70B via Groq, Gemini 2.0 Flash and DeepSeek-R1) against GPT-4o mini for clinical decision support in resource-limited healthcare settings. Alongside this, he applies XGBoost and SHAP to the DiaBD dataset (5,288 patients from Bangladesh) for diabetes risk prediction and explainability. Faculty-supervised, at the Department of Software Engineering, DIU. A journal manuscript is in progress."
+  },
+  {
+    "id": "research-2",
+    "category": "research",
+    "text": "Ongoing research (2026): Android Malware Concept Drift Detection. Studies longitudinal concept drift in Android malware detection, meaning how a detector's accuracy changes as malware evolves over time, using the McNdroid dataset and building on a review of recent concept-drift literature. Conducted at the Department of Software Engineering, DIU, 2026. Tags: concept drift, Android malware, ML security."
+  },
+  {
+    "id": "project-overview",
+    "category": "project",
+    "text": "Shoumik's portfolio lists six projects: TryOn.ai (featured SaaS), the Salon & Parlour Booking Platform (final-year project), Sign Language to Text (computer vision), Exam Ease (capstone), Fourth Wall, and the Blood Bank System."
   },
   {
     "id": "project-tryonai",
     "category": "project",
-    "text": "TryOn.ai — a B2B SaaS virtual try-on platform built with Next.js, FastAPI, Python, IDM-VTON, and Hugging Face, deployed on Vercel and Render. Merchants embed a widget on their storefront; customers upload a photo and instantly see themselves wearing any garment. Two tiers: Starter (IDM-VTON, free model) and Pro (fashn.ai) with API key management, usage tracking, and a live demo storefront. Built for DIU's 'AI in Entrepreneurship' showcase and startup incubator applications. Shoumik's featured/flagship project."
+    "text": "TryOn.ai — a featured B2B SaaS virtual try-on platform built with Next.js, Tailwind CSS, Supabase, FastAPI, Python, IDM-VTON and Hugging Face, deployed on Vercel and Render. Merchants embed a widget on their storefront; customers upload a photo and instantly see themselves wearing any garment. Two tiers: Starter (IDM-VTON, free model) and Pro (fashn.ai), with a tier-gated dashboard, API key management, usage tracking via Supabase Auth, and a live demo storefront. Built for DIU's 'AI in Entrepreneurship' showcase and startup incubator applications."
+  },
+  {
+    "id": "project-salon",
+    "category": "project",
+    "text": "Salon & Parlour Booking Platform — Shoumik's final-year project, built with React, TypeScript, FastAPI, Supabase, PostgreSQL and Cloudflare. It is a bilingual (English and Bangla) booking platform for salons and parlours in Bangladesh with four roles: customer, shop owner, staff and admin. Customers find nearby shops, book real free slots and follow a live queue, and the database itself blocks double bookings. The backend has 530+ tests that run on PostgreSQL in CI. It is a two-person project with teammate Somrat Sheikh; Shoumik owns the repository and built the design system, the public site, the booking journey, most of the backend and the deployment. GitHub: github.com/shoumiksoul01/salon-platform. Live demo: salon-platform.sheikhshoumik64.workers.dev."
   },
   {
     "id": "project-examease",
     "category": "project",
-    "text": "Exam Ease — a centralized academic scheduling system built with Java, React, System Design, and UML. Features role-based dashboards for Student, Teacher, and Admin. Shoumik led a team of 3 and produced full system documentation: Use Case, ER, Class, Activity, Sequence, and DFD diagrams following OBE principles. Capstone project supervised by Md Shohel Arman at DIU. GitHub: github.com/shoumiksoul01/Exam-Ease."
+    "text": "Exam Ease — a centralized academic scheduling system built with Java, React, System Design and UML. Features role-based React dashboards for Student, Teacher and Admin, including schedule conflict detection and reporting. Shoumik led a team of 3 and produced full system documentation: Use Case, ER, Class, Activity, Sequence and DFD diagrams following OBE principles. Capstone project (2026) supervised by Md Shohel Arman at DIU. GitHub: github.com/shoumiksoul01/Exam-Ease."
   },
   {
     "id": "project-fourthwall",
@@ -62,12 +82,17 @@
   {
     "id": "project-signlanguage",
     "category": "project",
-    "text": "Real-Time Sign Language to Text Conversion System — a webcam-based system recognizing ASL (American Sign Language) hand signs A-Z and converting them to text in real time. Built with Python, MediaPipe Tasks API (HandLandmarker) for 21-point hand landmark extraction, and a RandomForestClassifier trained on the ASL Alphabet dataset. Achieved 97.99% accuracy on 12,480 test samples, running entirely on CPU at ~17 FPS with no GPU or internet required. Built for the AI & Expert Systems Lab course at DIU. GitHub: github.com/shoumiksoul01/sign-language-to-text."
+    "text": "Sign Language to Text — a real-time ASL (American Sign Language) fingerspelling recognizer that runs in the browser. MediaPipe extracts 21 hand landmarks (63 features) from the webcam feed and a scikit-learn Random Forest classifies them into the 26 letters A-Z, reaching 97.99% accuracy on a held-out test split of 62,397 samples. The model is exported to ONNX and served client-side with ONNX Runtime Web on GitHub Pages, so it needs no GPU and no server. Built with Python, MediaPipe, scikit-learn, OpenCV and JavaScript for the AI & Expert Systems Lab course at DIU. GitHub: github.com/shoumiksoul01/sign-language-to-text."
   },
   {
     "id": "experience-rednetwork",
     "category": "experience",
-    "text": "Remote IT Officer at Red Network Ltd. (Dec 2025 – April 2026, Remote/Khulna, Bangladesh). Provided remote technical support for company systems, troubleshooting hardware, software, and connectivity issues. Assisted with cloud infrastructure monitoring and basic configuration aligned with AWS Cloud Security practices. Maintained IT process documentation and coordinated with the development team on system issues."
+    "text": "Remote Junior IT Officer at Red Network Ltd. (Dec 2025 – April 2026, about 5 months, remote from Khulna, Bangladesh). Provided remote technical support for company systems, troubleshooting hardware, software and connectivity issues. Assisted with cloud infrastructure monitoring and basic configuration aligned with AWS Cloud Security practices. Maintained IT process documentation and coordinated with the development team on system issues."
+  },
+  {
+    "id": "experience-skilljobs",
+    "category": "experience",
+    "text": "Campus Ambassador at Skill Jobs (2026 – Present, Daffodil International University, Dhaka). Coordinated the Skill Jobs NFC card promotional booth on campus and volunteered at the URIC drone seminar."
   },
   {
     "id": "experience-caretutors",
@@ -77,12 +102,12 @@
   {
     "id": "experience-dsc",
     "category": "experience",
-    "text": "Executive Member of the DIU Data Science Club (2024 – Present, DIU, Dhaka). Organized workshops and peer learning sessions on data science and AI tools, supporting AI literacy across the Software Engineering department."
+    "text": "Executive Member of the DIU Data Science Club (2024 – Present, DIU, Dhaka). Delivers peer teaching sessions and workshops on data science, machine learning and AI tools for members, and supports AI literacy and awareness initiatives across the Software Engineering department."
   },
   {
     "id": "experience-dreamers",
     "category": "experience",
-    "text": "Shoumik currently works as a Coding Instructor at Dreamers Academy, Bangladesh's largest coding education platform for school students, since October 2026. He teaches programming fundamentals (variables, loops, functions, and object-oriented programming) using Python, Scratch, HTML, CSS, and JavaScript to students through live online classes in Bangla and English, both one-on-one and in group batches."
+    "text": "Shoumik currently works part-time as a Coding Instructor at Dreamers Academy, Bangladesh's largest coding education platform for school students, since October 2026 (remote, live online classes). He teaches programming fundamentals (variables, loops, functions and object-oriented programming) using Python, Scratch, HTML, CSS and JavaScript to students aged 10 to 16, in Bangla and English, both one-on-one and in group batches."
   },
   {
     "id": "experience-dreamers-details",
