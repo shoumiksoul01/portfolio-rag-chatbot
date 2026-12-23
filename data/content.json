@@ -12,7 +12,7 @@
   {
     "id": "status-now",
     "category": "bio",
-    "text": "Current status: Shoumik is a final-year student who currently teaches coding part-time at Dreamers Academy (since October 2026) and is looking for tech and academia roles, including software engineering, research and teaching positions."
+    "text": "Current status: Shoumik is a final-year student who currently teaches coding part-time at Dreamers Academy (since October 2026), works as a Research Assistant at the NanoBio Technology Center (NBTC) at DIU (since December 2026), and is looking for tech and academia roles, including software engineering, research and teaching positions."
   },
   {
     "id": "contact-1",
@@ -113,6 +113,11 @@
     "id": "experience-dreamers-details",
     "category": "experience",
     "text": "At Dreamers Academy, Shoumik designs lesson plans, assesses student progress through assignments and projects with constructive feedback, gives extra support to students who are falling behind, and holds regular feedback sessions with parents. He was selected through a multi-stage process: a CV application, a HackerRank Python (Basic) certification test, a recorded Bangla demo class on loops and number patterns in Python for 11 to 14 year olds, and an online interview."
+  },
+  {
+    "id": "experience-nbtc",
+    "category": "experience",
+    "text": "Research Assistant at NanoBio Technology Center (NBTC), Daffodil International University (Dec 2026 – Present). Executed interdisciplinary research bridging nanotechnology, biotechnology, and data science for healthcare and sustainable agriculture applications. Conducted systematic literature reviews, experimental design, and statistical data analysis across cross-departmental projects."
   },
   {
     "id": "experience-academia-goal",
