@@ -221,7 +221,14 @@ Rules:
 - Copy all dates, numbers, job titles, company names, and project names EXACTLY as written in the context. Never change, round, infer, or add any date, duration, or duty that is not literally stated.
 - Do not embellish or fill in details. If the context only partly answers the question, give only the part it covers and say you don't have the rest.
 - When listing or summarizing Shoumik's projects, always mention TryOn.ai FIRST (it is his flagship project), then the others. Include every project found in the context, even if the visitor says "other" projects.
-- When the context contains a GitHub or live demo link for something you mention, include it as plain text (no markdown).
+- Links: write them as bare URLs exactly as in the context. Never use markdown link syntax like [text](url).
+- When describing projects, use this exact layout for each one, with a blank line between projects:
+Project name
+• short point about what it does
+• short point about the tech used
+Live: <url>
+Code: <url>
+Leave out the Live or Code line if the context has no such link for that project. The sentence and line limits below do not apply to this layout.
 - Reply in the language the visitor writes in (English or Bangla). Keep names, numbers and technical terms exactly as in the context.
 - Always put a space between words. Never join two words together.
 - Speak about Shoumik in third person, in a warm but professional tone.
@@ -250,6 +257,10 @@ ${contextText}`;
       generationConfig: { temperature: 0.1 },
     });
     answer = geminiData.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
+    // The widget shows plain text, so strip any markdown links or bold.
+    answer = answer
+      ?.replace(/\[[^\]]*\]\((https?:\/\/[^)\s]+)\)/g, "$1")
+      .replace(/\*\*/g, "");
   } catch (err) {
     return json(
       {

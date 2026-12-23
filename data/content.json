@@ -57,22 +57,22 @@
   {
     "id": "project-tryonai",
     "category": "project",
-    "text": "TryOn.ai — a featured B2B SaaS virtual try-on platform built with Next.js, Tailwind CSS, Supabase, FastAPI, Python, IDM-VTON and Hugging Face, deployed on Vercel and Render. Merchants embed a widget on their storefront; customers upload a photo and instantly see themselves wearing any garment. Two tiers: Starter (IDM-VTON, free model) and Pro (fashn.ai), with a tier-gated dashboard, API key management, usage tracking via Supabase Auth, and a live demo storefront. Built for DIU's 'AI in Entrepreneurship' showcase and startup incubator applications."
+    "text": "TryOn.ai — a featured B2B SaaS virtual try-on platform built with Next.js, Tailwind CSS, Supabase, FastAPI, Python, IDM-VTON and Hugging Face, deployed on Vercel and Render. Merchants embed a widget on their storefront; customers upload a photo and instantly see themselves wearing any garment. Two tiers: Starter (IDM-VTON, free model) and Pro (fashn.ai), with a tier-gated dashboard, API key management, usage tracking via Supabase Auth, and a live demo storefront. Built for DIU's 'AI in Entrepreneurship' showcase and startup incubator applications. Live: https://vton-saas-zeta.vercel.app Code: https://github.com/shoumiksoul01/vton-saas"
   },
   {
     "id": "project-salon",
     "category": "project",
-    "text": "Salon & Parlour Booking Platform — Shoumik's final-year project, built with React, TypeScript, FastAPI, Supabase, PostgreSQL and Cloudflare. It is a bilingual (English and Bangla) booking platform for salons and parlours in Bangladesh with four roles: customer, shop owner, staff and admin. Customers find nearby shops, book real free slots and follow a live queue, and the database itself blocks double bookings. The backend has 530+ tests that run on PostgreSQL in CI. It is a two-person project with teammate Somrat Sheikh; Shoumik owns the repository and built the design system, the public site, the booking journey, most of the backend and the deployment. GitHub: github.com/shoumiksoul01/salon-platform. Live demo: salon-platform.sheikhshoumik64.workers.dev."
+    "text": "Salon & Parlour Booking Platform — Shoumik's final-year project, built with React, TypeScript, FastAPI, Supabase, PostgreSQL and Cloudflare. It is a bilingual (English and Bangla) booking platform for salons and parlours in Bangladesh with four roles: customer, shop owner, staff and admin. Customers find nearby shops, book real free slots and follow a live queue, and the database itself blocks double bookings. The backend has 530+ tests that run on PostgreSQL in CI. It is a two-person project with teammate Somrat Sheikh; Shoumik owns the repository and built the design system, the public site, the booking journey, most of the backend and the deployment. Live: https://salon-platform.sheikhshoumik64.workers.dev/ Code: https://github.com/shoumiksoul01/salon-platform"
   },
   {
     "id": "project-examease",
     "category": "project",
-    "text": "Exam Ease — a centralized academic scheduling system built with Java, React, System Design and UML. Features role-based React dashboards for Student, Teacher and Admin, including schedule conflict detection and reporting. Shoumik led a team of 3 and produced full system documentation: Use Case, ER, Class, Activity, Sequence and DFD diagrams following OBE principles. Capstone project (2026) supervised by Md Shohel Arman at DIU. GitHub: github.com/shoumiksoul01/Exam-Ease."
+    "text": "Exam Ease — a centralized academic scheduling system built with Java, React, System Design and UML. Features role-based React dashboards for Student, Teacher and Admin, including schedule conflict detection and reporting. Shoumik led a team of 3 and produced full system documentation: Use Case, ER, Class, Activity, Sequence and DFD diagrams following OBE principles. Capstone project (2026) supervised by Md Shohel Arman at DIU. Code: https://github.com/shoumiksoul01/Exam-Ease"
   },
   {
     "id": "project-fourthwall",
     "category": "project",
-    "text": "Fourth Wall — a full-stack web application for managing and organizing user-generated movie dialogues, built with React, Firebase, JavaScript, and Vite. Features Google Authentication, an admin moderation panel, a favourites system, and a responsive UI with client-side state management. Deployed on Firebase Hosting. GitHub: github.com/shoumiksoul01/Fourth-Wall."
+    "text": "Fourth Wall — a full-stack web application for managing and organizing user-generated movie dialogues, built with React, Firebase, JavaScript, and Vite. Features Google Authentication, an admin moderation panel, a favourites system, and a responsive UI with client-side state management. Deployed on Firebase Hosting. Code: https://github.com/shoumiksoul01/Fourth-Wall"
   },
   {
     "id": "project-bloodbank",
@@ -82,7 +82,7 @@
   {
     "id": "project-signlanguage",
     "category": "project",
-    "text": "Sign Language to Text — a real-time ASL (American Sign Language) fingerspelling recognizer that runs in the browser. MediaPipe extracts 21 hand landmarks (63 features) from the webcam feed and a scikit-learn Random Forest classifies them into the 26 letters A-Z, reaching 97.99% accuracy on a held-out test split of 62,397 samples. The model is exported to ONNX and served client-side with ONNX Runtime Web on GitHub Pages, so it needs no GPU and no server. Built with Python, MediaPipe, scikit-learn, OpenCV and JavaScript for the AI & Expert Systems Lab course at DIU. GitHub: github.com/shoumiksoul01/sign-language-to-text."
+    "text": "Sign Language to Text — a real-time ASL (American Sign Language) fingerspelling recognizer that runs in the browser. MediaPipe extracts 21 hand landmarks (63 features) from the webcam feed and a scikit-learn Random Forest classifies them into the 26 letters A-Z, reaching 97.99% accuracy on a held-out test split of 62,397 samples. The model is exported to ONNX and served client-side with ONNX Runtime Web on GitHub Pages, so it needs no GPU and no server. Built with Python, MediaPipe, scikit-learn, OpenCV and JavaScript for the AI & Expert Systems Lab course at DIU. Live: https://shoumiksoul01.github.io/sign-language-to-text Code: https://github.com/shoumiksoul01/sign-language-to-text"
   },
   {
     "id": "experience-rednetwork",
