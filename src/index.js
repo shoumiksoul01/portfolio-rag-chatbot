@@ -200,7 +200,7 @@ async function handleChat(request, env, corsHeaders) {
   const queryVector = await embed(env, rewritten.query);
 
   const queryOptions = {
-    topK: 8,
+    topK: 12,
     returnMetadata: true,
   };
   if (rewritten.category) {

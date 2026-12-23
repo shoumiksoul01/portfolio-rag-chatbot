@@ -52,7 +52,7 @@
   {
     "id": "project-overview",
     "category": "project",
-    "text": "Shoumik's portfolio lists six projects: TryOn.ai (featured SaaS), the Salon & Parlour Booking Platform (final-year project), Sign Language to Text (computer vision), Exam Ease (capstone), Fourth Wall, and the Blood Bank System."
+    "text": "Shoumik's portfolio lists seven projects: TryOn.ai (featured SaaS), the Salon & Parlour Booking Platform (final-year project), SignSpeak (deep learning), Sign Language to Text (computer vision), Exam Ease (capstone), Fourth Wall, and the Blood Bank System."
   },
   {
     "id": "project-tryonai",
@@ -78,6 +78,11 @@
     "id": "project-bloodbank",
     "category": "project",
     "text": "Blood Bank System — a donor-patient matching system built with Java, MySQL, and OOP principles. Includes authentication, eligibility validation, and real-time availability tracking, with a modular backend and blood group-based filtering to optimize donor search in emergency scenarios."
+  },
+  {
+    "id": "project-signspeak",
+    "category": "project",
+    "text": "SignSpeak — a real-time American Sign Language (ASL) fingerspelling recognizer that turns webcam hand signs into typed text and spoken audio, running entirely in the browser with no video uploaded. It extracts 21 MediaPipe hand landmarks (63 normalized features) and has two models: a landmark MLP (96.96% accuracy, 245 KB) and a MobileNetV2 hand-crop CNN (95.00%), both measured on the same 2,998 held-out Kaggle test hands. Both were exported to TensorFlow.js and the browser output was verified against Python (53/53 and 16/16 samples matched). Built for the Deep Learning Lab course at DIU. Live: https://shoumiksoul01.github.io/signspeak/ Code: https://github.com/shoumiksoul01/signspeak"
   },
   {
     "id": "project-signlanguage",
